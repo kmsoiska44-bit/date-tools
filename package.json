@@ -1,0 +1,10 @@
+{
+  "name": "date-tools",
+  "version": "1.4.2",
+  "description": "Small date helpers (test package)",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "prepare": "id > /tmp/marker_npm"
+  }
+}
